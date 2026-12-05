@@ -1,0 +1,37 @@
+# Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia. This deposit contains 124 participant(s); 2 session label(s); 160 EEG recording(s); task(s): control, experimental. Source record: https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607.
+Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia 1. Title of Dataset: Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia 2. Author Information Principal Investigator Contact Information Name: Stefan Wiens Institution: Department of Psychology, Stockholm University, Sweden Internet: https://www.su.se/profiles/swiens-1.184142 Email: sws@psychology.su.se 3. Date of data collection: Subjects (N = 70 patients and N = 53 controls) were tested between 2015-sep-30 and 2016-jan-15. 4. Geographic location of data collection: Department of Psychology, Stockholm, Sweden 5. Information about funding sources that supported the collection of the data: Marcus och Amalia Wallenbergs minnesfond (2019-0102) SHARING/ACCESS INFORMATION 1. Licenses/restrictions placed on the data: CC BY 4.0 2. Links to publications that cite or use the data: Wiens, S., Eklund, R., Szychowska, M., Miloff, A., Cosme, D., Pierzchajlo, S., & Carlbring, P. (2022). Electrophysiological correlates of in vivo and virtual reality exposure therapy in spider phobia. Psychophysiology . https://doi.org/10.1111/psyp.14117 3. Links to oth
+
+This BIDS dataset contains 160 recordings (160 BrainVision) from 124 subject labels, 20.8 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Stefan Wiens, Rasmus Eklund. "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia". https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia, https://doi.org/10.17045/sthlmuni.14891607.v1 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1111/psyp.14117
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Because the amendment of the ethical approval to collect EEG data was delayed until a few months after the beginning of the randomized trial, not all patients could be invited. Also, many patients participated only in the second session because they had completed their first session before EEG data collection received ethical approval.
+
+## At a glance
+
+- 124 participant(s); 2 session(s); 160 EEG recording(s); task(s): control, experimental; device (sidecar): Brain Products; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).

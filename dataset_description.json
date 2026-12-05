@@ -1,0 +1,25 @@
+{
+  "Name": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Stefan Wiens",
+    "Rasmus Eklund"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17045/sthlmuni.14891607.v1",
+      "URL": "https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1111/psyp.14117",
+    "https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607"
+  ],
+  "EthicsApprovals": [
+    "Because the amendment of the ethical approval to collect EEG data was delayed until a few months after the beginning of the randomized trial, not all patients could be invited. Also, many patients participated only in the second session because they had completed their first session before EEG data collection received ethical approval."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
