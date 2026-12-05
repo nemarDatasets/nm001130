@@ -1,0 +1,91 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Stefan Wiens": {
+      "orcid": "0000-0003-4531-4313",
+      "affiliations": [
+        {
+          "name": "Stockholm University",
+          "identifier": "https://grid.ac/institutes/grid.10548.38",
+          "scheme": "GRID"
+        }
+      ]
+    },
+    "Rasmus Eklund": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17045/sthlmuni.14891607.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/psyp.14117",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001130",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001130",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.56 GB (321 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings from patients with spider phobia and healthy controls, collected to study electrophysiological correlates of in-vivo and virtual reality exposure therapy. The dataset includes 124 participants, 2 sessions and 160 BrainVision recordings, converted to BIDS from the original figshare release. Data were collected at Stockholm University between 2015 and 2016.",
+  "methods_description": "EEG was recorded with a Brain Products system at a sampling rate of 256 Hz. Seventy patients and 53 controls were tested between September 2015 and January 2016 at the Department of Psychology, Stockholm University. Patients were tested in sessions around exposure therapy, with tasks labeled control and experimental.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "spider phobia"
+    },
+    {
+      "term": "Virtual Reality Exposure Therapy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D063367"
+    },
+    {
+      "term": "in vivo exposure therapy"
+    },
+    {
+      "term": "Phobic Disorders",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010698"
+    },
+    {
+      "term": "randomized trial"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Marcus och Amalia Wallenbergs minnesfond",
+      "award_number": "2019-0102"
+    }
+  ],
+  "source_hash": "e536a07002a445c75423ac2d5587e26e34d70cd803cc209941e75a9ce0c90528"
+}
