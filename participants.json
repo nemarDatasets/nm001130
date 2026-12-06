@@ -5,8 +5,8 @@
   "cohort": {
     "Description": "Clinical group corresponding to upstream MNE-BIDS task-experimental ('patient') vs. task-control ('control').",
     "Levels": {
-      "patient": "Spider-phobic patient cohort from the NCT02533310 IVET vs. VRET randomized controlled trial (71 folders deposited; 70 analyzed + 1 excluded for EEG artifacts in Wiens & Eklund 2022).",
-      "control": "Non-phobic control cohort (53 participants, ses-01)."
+      "patient": "Spider-phobic patient cohort from the NCT02533310 IVET vs. VRET randomized controlled trial (71 folders deposited; 70 analyzed [33 IVET + 37 VRET] + 1 excluded for EEG artifacts in Wiens et al. 2022).",
+      "control": "Non-phobic university-student control cohort (53 folders deposited; 52 analyzed + 1 excluded for EEG artifacts in Wiens et al. 2022, ses-01)."
     }
   },
   "sessions": {
