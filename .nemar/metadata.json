@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
-  "description": "A preprocessed BIDS-EEG derivative of recordings from patients with spider phobia and non-phobic controls, collected before and after in-vivo or virtual reality exposure therapy. EEG was recorded with a 64-channel BioSemi ActiveTwo system while participants performed a fixation-cross detection task with task-irrelevant spider and neutral pictures in the background. The derivative contains 160 continuous recordings from 124 participants, high-pass filtered, re-referenced to the average, ICA-cleaned for eye blinks, and resampled to 256 Hz.",
-  "methods_description": "EEG was recorded at 512 Hz from 64 scalp electrodes with a BioSemi ActiveTwo system. Patients were recorded about 1 week before and 1 week after treatment. Upstream preprocessing in MNE-Python used a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, and FastICA eye-blink removal. Data were resampled to 256 Hz and saved in BrainVision format.",
+  "description": "A preprocessed BIDS-EEG derivative of recordings from spider-phobic patients and non-phobic controls, collected before and after exposure therapy (in-vivo or virtual reality). Participants performed a fixation-cross luminance-detection task while task-irrelevant spider and neutral pictures appeared in the background. The dataset contains 160 continuous 64-channel BioSemi recordings from 124 participants, preprocessed with MNE-Python (filtering, interpolation, average reference, ICA blink removal) and resampled to 256 Hz.",
+  "methods_description": "EEG was recorded from 64 scalp electrodes with a BioSemi ActiveTwo system at 512 Hz, about 1 week before and 1 week after treatment. Preprocessing in MNE-Python comprised a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing and FastICA eye-blink removal. Data were resampled to 256 Hz and saved in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,10 +27,10 @@
       "term": "spider phobia"
     },
     {
-      "term": "exposure therapy"
+      "term": "virtual reality exposure therapy"
     },
     {
-      "term": "virtual reality"
+      "term": "in vivo exposure therapy"
     },
     {
       "term": "Phobic Disorders",
@@ -38,7 +38,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010698"
     },
     {
-      "term": "randomized controlled trial"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -90,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1d243bc8f83ad50c996683ea7f3113e0f67fd1c0cbe993db30cc40d933438705"
+  "source_hash": "45a836c6dafe0c2b515602e71c8cf5d71e7f1d57aecf05088fa77116fda74e47"
 }
