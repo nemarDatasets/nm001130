@@ -1,37 +1,29 @@
 # Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia
 
-## What this dataset is
+## Overview (Preprocessed BIDS-EEG Derivative)
 
-BIDS (raw) EEG dataset: Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia. This deposit contains 124 participant(s); 2 session label(s); 160 EEG recording(s); task(s): control, experimental. Source record: https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607.
-Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia 1. Title of Dataset: Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia 2. Author Information Principal Investigator Contact Information Name: Stefan Wiens Institution: Department of Psychology, Stockholm University, Sweden Internet: https://www.su.se/profiles/swiens-1.184142 Email: sws@psychology.su.se 3. Date of data collection: Subjects (N = 70 patients and N = 53 controls) were tested between 2015-sep-30 and 2016-jan-15. 4. Geographic location of data collection: Department of Psychology, Stockholm, Sweden 5. Information about funding sources that supported the collection of the data: Marcus och Amalia Wallenbergs minnesfond (2019-0102) SHARING/ACCESS INFORMATION 1. Licenses/restrictions placed on the data: CC BY 4.0 2. Links to publications that cite or use the data: Wiens, S., Eklund, R., Szychowska, M., Miloff, A., Cosme, D., Pierzchajlo, S., & Carlbring, P. (2022). Electrophysiological correlates of in vivo and virtual reality exposure therapy in spider phobia. Psychophysiology . https://doi.org/10.1111/psyp.14117 3. Links to oth
+Preprocessed BIDS-EEG derivative (`BIDS 1.10.0`, `DatasetType: derivative`, BrainVision `IEEE_FLOAT_32` at `256.0 Hz`) from **Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia** (`https://doi.org/10.17045/sthlmuni.14891607.v1`, `https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607`, `v1`, `CC-BY-4.0`), accompanying Wiens, Eklund, Szychowska, Miloff, Cosme, Pierzchajlo, & Carlbring (2022, *Psychophysiology*, `59`(12), `e14117`, `https://doi.org/10.1111/psyp.14117`) and the parent registered clinical trial (`NCT02533310`, Miloff et al., 2016, *Trials*, `17`:60, `https://doi.org/10.1186/s13063-016-1171-1`).
 
-This BIDS dataset contains 160 recordings (160 BrainVision) from 124 subject labels, 20.8 h of data in total (measured from the file headers).
+- **Participant count reconciliation (`124` participant folders vs. `123` analyzed):** Upstream text states N = 70 patients and N = 53 controls (123 analyzed), while the deposited BIDS archive contains 124 subjects (71 patient folders sub-001 to sub-080 plus 53 control folders sub-101 to sub-154) because the 1 patient excluded for excessive EEG artifacts in Wiens & Eklund (2022) remains in the upstream archive.
+- **Recordings and duration:** `160` continuous preprocessed BrainVision recordings across `124` participants (`ses-01` ~1 week pre-treatment and `ses-02` ~1 week post-treatment; many patients have `ses-02` only because EEG ethical-approval amendment arrived after their `ses-01` visit), totaling **`20.761667` hours**.
 
+## Original acquisition vs. upstream MNE-Python preprocessing
 
-## Citation and contact
+- **Original BioSemi acquisition (`512.0 Hz`, Stockholm University, `50 Hz` mains):** Recorded from `64` scalp electrodes (`10-20` system) using a **BioSemi ActiveTwo** system (`BioSemi, Amsterdam, Netherlands`) at **`512.0 Hz`** with a **`208.0 Hz`** hardware low-pass filter (`CMS/DRL` online reference, no hardware high-pass filter).
+- **Upstream preprocessing in deposited files (`256.0 Hz`):** Upstream `data_EEG.zip` provides MNE-BIDS (`pybv 0.5.0`) preprocessed continuous recordings (`256.0 Hz`, `IEEE_FLOAT_32`, `64` `EEG` channels in `uV`) after `0.1 Hz` `4th`-order two-pass Butterworth high-pass filtering, spherical-spline interpolation of noisy channels, common average re-referencing (`EEGReference = average`), and FastICA eye-blink artifact removal in MNE-Python. Raw `512 Hz` BDF files are not distributed upstream.
+- **Task and session label key (preserved verbatim from upstream MNE-BIDS):** During all EEG recordings, participants performed a central fixation-cross luminance-disappearance detection task while task-irrelevant spider and neutral pictures appeared in the background. Upstream MNE-BIDS encoded cohort membership in the `task-*` entity:
+  - **`task-experimental` (`sub-001`–`sub-080`, `71` patient folders, `107` recordings across `ses-01`/`ses-02`):** Spider-phobic patient group (`IVET` or `VRET` exposure therapy).
+  - **`task-control` (`sub-101`–`sub-154`, `53` control folders, `53` recordings in `ses-01`):** Non-phobic control group.
+- **Header dates and repository scope:** All `160` `.vmrk` `New Segment` markers carry anonymized dates and `*_scans.tsv` records `acq_time = n/a`. All `160` BrainVision EEG triplets (`124` participants) from the upstream EEG release are converted here; auxiliary R/HTML statistical reports (`VR_spider_*`) and methodological supplements are not part of this BIDS deposit and remain at the upstream Figshare record.
 
-Stefan Wiens, Rasmus Eklund. "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia". https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607. This deposit is a signal-identical BIDS conversion of that release.
+## Events
 
-## Source
-Upstream record: Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia, https://doi.org/10.17045/sthlmuni.14891607.v1 (CC-BY-4.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1111/psyp.14117
+The `*_events.tsv` files hold the BrainVision event markers, and `*_events.json` documents the columns and `trial_type` picture/stimulus `Levels` (`code/events_code_table.json` provenance).
+<!-- enrich_events -->
 
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- BrainVision files (header, marker and data file) are copied unmodified apart from file renaming and the references between the three files; the markers are also listed in `events.tsv`.
+## Source, citation, licence, and ethics (`2026-12-06`)
 
-## What was left out
-Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Because the amendment of the ethical approval to collect EEG data was delayed until a few months after the beginning of the randomized trial, not all patients could be invited. Also, many patients participated only in the second session because they had completed their first session before EEG data collection received ethical approval.
-
-## At a glance
-
-- 124 participant(s); 2 session(s); 160 EEG recording(s); task(s): control, experimental; device (sidecar): Brain Products; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
+- **Upstream dataset (`SourceDatasets`):** Stefan Wiens & Rasmus Eklund (2022). *Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia* (`v1`). Stockholm University Figshare, `https://doi.org/10.17045/sthlmuni.14891607.v1` (`https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607`).
+- **Associated publications:** Wiens et al. (2022, *Psychophysiology*, `https://doi.org/10.1111/psyp.14117`); parent RCT protocol Miloff et al. (2016, *Trials*, `17`:60, `https://doi.org/10.1186/s13063-016-1171-1`).
+- **Licence:** `CC-BY-4.0` (Creative Commons Attribution 4.0 International, matching Stockholm University Figshare `v1`; see `LICENSE`).
+- **Ethics approvals (`EthicsApprovals`):** `"This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31)."` (verbatim from Miloff et al., 2016, `PMC4736108`) and `"Because the amendment of the ethical approval to collect EEG data was delayed until a few months after the beginning of the randomized trial, not all patients could be invited. Also, many patients participated only in the second session because they had completed their first session before EEG data collection received ethical approval."` (verbatim from Wiens & Eklund, 2022, `Participants`).

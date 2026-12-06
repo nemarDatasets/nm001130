@@ -1,5 +1,15 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Upstream MNE-BIDS participant identifier (sub-001..sub-080: 71 spider-phobic patients; sub-101..sub-154: 53 non-phobic controls)."
+  },
+  "cohort": {
+    "Description": "Clinical group corresponding to upstream MNE-BIDS task-experimental ('patient') vs. task-control ('control').",
+    "Levels": {
+      "patient": "Spider-phobic patient cohort from the NCT02533310 IVET vs. VRET randomized controlled trial (71 folders deposited; 70 analyzed + 1 excluded for EEG artifacts in Wiens & Eklund 2022).",
+      "control": "Non-phobic control cohort (53 participants, ses-01)."
+    }
+  },
+  "sessions": {
+    "Description": "Available recording sessions (ses-01 ~1 week pre-treatment; ses-02 ~1 week post-treatment)."
   }
 }

@@ -1,7 +1,7 @@
 {
   "Name": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Stefan Wiens",
@@ -10,16 +10,27 @@
   "SourceDatasets": [
     {
       "DOI": "10.17045/sthlmuni.14891607.v1",
-      "URL": "https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607"
+      "URL": "https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1111/psyp.14117",
-    "https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607"
+    "https://doi.org/10.1186/s13063-016-1171-1",
+    "https://su.figshare.com/articles/dataset/Open_data_Electrophysiological_correlates_of_in-vivo_and_virtual_reality_therapy_in_spider_phobia/14891607",
+    "https://doi.org/10.17045/sthlmuni.14891607.v1"
   ],
   "EthicsApprovals": [
+    "This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31).",
     "Because the amendment of the ethical approval to collect EEG data was delayed until a few months after the beginning of the randomized trial, not all patients could be invited. Also, many patients participated only in the second session because they had completed their first session before EEG data collection received ethical approval."
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the Stockholm University Figshare v1 dataset (Wiens & Eklund, 2022, \"Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia\", https://doi.org/10.17045/sthlmuni.14891607.v1) and the associated article: Wiens, S., Eklund, R., Szychowska, M., Miloff, A., Cosme, D., Pierzchajlo, S., & Carlbring, P. (2022). Electrophysiological correlates of in vivo and virtual reality exposure therapy in spider phobia. Psychophysiology, 59(12), e14117 (https://doi.org/10.1111/psyp.14117).",
+  "GeneratedBy": [
+    {
+      "Name": "MNE-Python / pybv",
+      "Version": "0.5.0",
+      "Description": "Upstream EEG preprocessing by Wiens & Eklund (2022): 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, FastICA eye-blink artifact removal, and resampling from 512 Hz BioSemi ActiveTwo acquisition to 256.0 Hz BrainVision IEEE_FLOAT_32 BIDS format."
+    }
+  ]
 }

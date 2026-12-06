@@ -1,18 +1,31 @@
 {
   "TaskName": "control",
-  "Manufacturer": "Brain Products",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 256.0,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "HighPassFilter": {
+      "CutoffHz": 0.1,
+      "Description": "MNE-Python 4th-order two-pass Butterworth high-pass filter (with spherical-spline interpolation, common average re-referencing, FastICA eye-blink removal, and resampling to 256 Hz)"
+    }
+  },
   "RecordingDuration": 581.99609375,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGReference": "average",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "international 10-20 system (64-channel BioSemi montage)",
   "EEGChannelCount": 64,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Fixation-cross luminance-disappearance detection task with task-irrelevant background spider and neutral pictures in the non-phobic control cohort (upstream MNE-BIDS label task-control; ses-01).",
+  "ManufacturersModelName": "ActiveTwo",
+  "HardwareFilters": {
+    "LowPassFilter": {
+      "CutoffHz": 208.0,
+      "Description": "BioSemi ActiveTwo hardware low-pass filter during original 512 Hz acquisition"
+    }
+  }
 }

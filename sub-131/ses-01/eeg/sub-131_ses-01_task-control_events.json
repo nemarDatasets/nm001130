@@ -14,18 +14,8 @@
     "LongName": "Event sample"
   },
   "value": {
-    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
-    "LongName": "Event marker value",
-    "Levels": {
-      "1": "Stimulus/S 10",
-      "2": "Stimulus/S 20",
-      "3": "Stimulus/S 30",
-      "4": "Stimulus/S 40",
-      "5": "Stimulus/S110",
-      "6": "Stimulus/S120",
-      "7": "Stimulus/S130",
-      "8": "Stimulus/S140"
-    }
+    "LongName": "Per-recording MNE event index",
+    "Description": "Sequential integer index assigned per recording by MNE-BIDS during BrainVision marker export (see the trial_type column and its Levels for the actual BrainVision Stimulus/S marker strings and picture condition meanings)."
   },
   "trial_type": {
     "Description": "The type, category, or name of the event.",
