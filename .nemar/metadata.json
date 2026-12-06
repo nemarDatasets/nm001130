@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
-  "description": "EEG recordings from patients with spider phobia and healthy controls, collected at Stockholm University to study electrophysiological correlates of in-vivo and virtual reality exposure therapy. The BIDS dataset contains 160 BrainVision recordings from 124 participant labels across two sessions, with experimental and control tasks. It is a signal-identical BIDS conversion of the original figshare release.",
-  "methods_description": "Patients (N = 70) and controls (N = 53) were tested between September 2015 and January 2016 at the Department of Psychology, Stockholm University. EEG was recorded with Brain Products equipment at a sampling rate of 256 Hz, in two sessions, during experimental and control tasks.",
+  "description": "A preprocessed BIDS-EEG derivative of recordings from patients with spider phobia and non-phobic controls, collected before and after in-vivo or virtual reality exposure therapy. EEG was recorded with a 64-channel BioSemi ActiveTwo system while participants performed a fixation-cross detection task with task-irrelevant spider and neutral pictures in the background. The derivative contains 160 continuous recordings from 124 participants, high-pass filtered, re-referenced to the average, ICA-cleaned for eye blinks, and resampled to 256 Hz.",
+  "methods_description": "EEG was recorded at 512 Hz from 64 scalp electrodes with a BioSemi ActiveTwo system. Patients were recorded about 1 week before and 1 week after treatment. Upstream preprocessing in MNE-Python used a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, and FastICA eye-blink removal. Data were resampled to 256 Hz and saved in BrainVision format.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Stefan Wiens": {
       "orcid": "0000-0003-4531-4313",
@@ -27,10 +27,10 @@
       "term": "spider phobia"
     },
     {
-      "term": "virtual reality exposure therapy"
+      "term": "exposure therapy"
     },
     {
-      "term": "in vivo exposure therapy"
+      "term": "virtual reality"
     },
     {
       "term": "Phobic Disorders",
@@ -38,9 +38,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010698"
     },
     {
-      "term": "Virtual Reality Exposure Therapy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D063367"
+      "term": "randomized controlled trial"
     }
   ],
   "related_identifiers": [
@@ -63,6 +61,11 @@
       "identifier": "https://nemar.org/dataset/nm001130",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1186/s13063-016-1171-1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -87,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2f14c5d9de2d9a670cf373301f54dc7f108255d460c4f6595b5683a962ce443c"
+  "source_hash": "1d243bc8f83ad50c996683ea7f3113e0f67fd1c0cbe993db30cc40d933438705"
 }
