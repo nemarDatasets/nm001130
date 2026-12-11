@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
-  "description": "EEG recordings from a randomized controlled trial comparing in-vivo exposure therapy and virtual reality exposure therapy in individuals with spider phobia. The dataset contains preprocessed EEG data converted to BIDS, intended to examine electrophysiological correlates of treatment. It derives from the open data deposit at Stockholm University and accompanies the associated Psychophysiology article.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 512 Hz. Preprocessing included a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, FastICA eye-blink artifact removal, and resampling to 256 Hz. Data were saved in BrainVision format.",
+  "description": "EEG recordings from a randomized controlled trial comparing in-vivo exposure therapy with virtual reality exposure therapy in individuals with spider phobia. This BIDS derivative is a processed conversion of the upstream Stockholm University figshare release. It provides preprocessed, resampled BrainVision-format EEG data for studying electrophysiological correlates of treatment.",
+  "methods_description": "Data were originally acquired with a BioSemi ActiveTwo system at 512 Hz. Preprocessing used MNE-Python and included a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, FastICA eye-blink artifact removal, and resampling to 256 Hz. Data were saved in BrainVision IEEE_FLOAT_32 format following BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,10 +30,7 @@
       "term": "virtual reality exposure therapy"
     },
     {
-      "term": "Implosive Therapy",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007171"
+      "term": "in vivo exposure therapy"
     },
     {
       "term": "randomized controlled trial"
@@ -95,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f29521dc725db9c98e7b80a92ebaf00f2ea0a0ad3aeab3fc72d1b4974581d2d8"
+  "source_hash": "1e60807fcd7e378fc9e17b34ff0f55e78d0e313d86a1973cb268b1b1b6a9a622"
 }
