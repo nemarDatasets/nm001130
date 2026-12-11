@@ -1,6 +1,9 @@
 1.0.1 2026-12-11
   - Add verified EthicsApprovals from EuropePMC:PMC4736108 and ensure regular-Git metadata.
 
+1.0.1 2026-12-11
+  - Add verified EthicsApprovals from EuropePMC:PMC4736108 and ensure regular-Git metadata.
+
 1.0.4 2026-12-06
   - Omitted EthicsApprovals from dataset_description.json because neither Wiens et al. (2022) nor the Figshare record names the approving ethics body covering both the EEG amendment and the 53 control participants (retaining parent RCT Dnr 472-31 and delayed-amendment context in README).
   - Corrected participant count reconciliation in README and participants.json (124 folders = 71 patients + 53 controls vs. 122 analyzed = 70 patients + 52 controls after 1 patient and 1 control artifact exclusion) and referenced exact upstream Figshare archive names data_bids.zip and MNE-python.zip.
@@ -25,4 +28,3 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia (DOI 10.17045/sthlmuni.14891607.v1): recordings converted without altering the signals.
