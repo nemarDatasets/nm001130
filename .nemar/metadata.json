@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
-  "description": "A preprocessed BIDS-EEG derivative of recordings from spider-phobic patients and non-phobic controls, collected before and after exposure therapy (in-vivo or virtual reality). Participants performed a fixation-cross luminance-detection task while task-irrelevant spider and neutral pictures appeared in the background. The dataset contains 160 continuous 64-channel BioSemi recordings from 124 participants, preprocessed with MNE-Python (filtering, interpolation, average reference, ICA blink removal) and resampled to 256 Hz.",
-  "methods_description": "EEG was recorded from 64 scalp electrodes with a BioSemi ActiveTwo system at 512 Hz, about 1 week before and 1 week after treatment. Preprocessing in MNE-Python comprised a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing and FastICA eye-blink removal. Data were resampled to 256 Hz and saved in BrainVision format.",
+  "description": "EEG recordings from a randomized controlled trial comparing in-vivo exposure therapy and virtual reality exposure therapy in individuals with spider phobia. The dataset contains preprocessed EEG data converted to BIDS, intended to examine electrophysiological correlates of treatment. It derives from the open data deposit at Stockholm University and accompanies the associated Psychophysiology article.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 512 Hz. Preprocessing included a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, FastICA eye-blink artifact removal, and resampling to 256 Hz. Data were saved in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,17 +30,18 @@
       "term": "virtual reality exposure therapy"
     },
     {
-      "term": "in vivo exposure therapy"
+      "term": "Implosive Therapy",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007171"
+    },
+    {
+      "term": "randomized controlled trial"
     },
     {
       "term": "Phobic Disorders",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010698"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -86,11 +87,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "45a836c6dafe0c2b515602e71c8cf5d71e7f1d57aecf05088fa77116fda74e47"
+  "source_hash": "f29521dc725db9c98e7b80a92ebaf00f2ea0a0ad3aeab3fc72d1b4974581d2d8"
 }
