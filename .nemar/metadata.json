@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
-  "description": "This dataset is a BIDS derivative of EEG recordings from a randomized controlled trial (ClinicalTrials.gov NCT02533310) comparing in-vivo exposure therapy and virtual reality exposure therapy in individuals with spider phobia. It contains preprocessed EEG data, converted from the upstream Stockholm University figshare release (Wiens & Eklund, 2022), intended to examine the electrophysiological correlates of treatment. The associated article (Wiens, Eklund, Szychowska, Miloff, Cosme, Pierzchajlo, & Carlbring, 2022, Psychophysiology) describes the study.",
-  "methods_description": "EEG was originally acquired at 512 Hz with a BioSemi ActiveTwo system. Upstream preprocessing applied a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, and FastICA eye-blink artifact removal. The data were resampled to 256 Hz and saved in BrainVision format within BIDS.",
+  "description": "This dataset contains EEG recordings from a randomized controlled trial of exposure therapy for spider phobia, comparing in-vivo exposure with gamified virtual reality exposure. It is a processed BIDS derivative of the upstream open release, with filtering, interpolation of noisy channels, re-referencing, ICA-based eye-blink removal and resampling applied. The data support investigation of electrophysiological correlates of treatment for specific phobia.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 512 Hz. Preprocessing used MNE-Python with a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, FastICA eye-blink artifact removal, and resampling to 256 Hz. The data were saved in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,12 +27,13 @@
       "term": "spider phobia"
     },
     {
-      "term": "Virtual Reality Exposure Therapy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D063367"
+      "term": "virtual reality exposure therapy"
     },
     {
-      "term": "in vivo exposure therapy"
+      "term": "Implosive Therapy",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007171"
     },
     {
       "term": "Phobic Disorders",
@@ -94,5 +95,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6dfbd8bdf2c43e3214d544a79965dbf57498f7a88bb58ae581e356d290e06c18"
+  "source_hash": "6aaa2d8f09d6206b92d3b69775d665843fe4cd6646dfb023be59fe4e3468abf3"
 }
