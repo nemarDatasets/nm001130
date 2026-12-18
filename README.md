@@ -58,3 +58,7 @@ Source: EuropePMC:PMC4736108
 > This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
 
 Source: EuropePMC:PMC4736108
+
+## Derivative Scope and Cohort
+
+This derivative release carries over preprocessed EEG data, session labels, and processing from the upstream release (`doi:10.17045/sthlmuni.14891607.v1`). It includes 124 participant rows, intentionally retaining extra/analysis-excluded recordings alongside the EEG paper's final analysis cohort. Ethics approval and participant consent follow the study protocol and its EEG amendment as documented in the associated EEG paper.

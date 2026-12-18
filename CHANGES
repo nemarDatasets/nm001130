@@ -1,4 +1,4 @@
-1.0.8	2026-12-15
+1.0.8	2026-12-18
   - Add verified EthicsApprovals from EuropePMC:PMC4736108 and ensure regular-Git metadata.
 
 1.0.7 2026-12-11
@@ -49,3 +49,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05
+  - Documented derivative scope, 124 participant rows vs final analysis cohort, and EEG amendment ethics context in README.
