@@ -2,3 +2,4 @@
   - Aligned CHANGES version history with dataset_description.json (Version 1.0.8) and current release.
   - Added exact session/recording breakdown (124 subs, 160 recs: 94 ses-01, 66 ses-02) in README.
   - Added exact EEG picture-detection task description in README.
+  - Updated EEG task description to fixation-cross brief-change detection per 10.1111/psyp.14117 Methods 2.3.
