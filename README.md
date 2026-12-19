@@ -62,3 +62,7 @@ Source: EuropePMC:PMC4736108
 ## Derivative Scope and Cohort
 
 This derivative release carries over preprocessed EEG data, session labels, and processing from the upstream release (`doi:10.17045/sthlmuni.14891607.v1`). It includes 124 participant rows, intentionally retaining extra/analysis-excluded recordings alongside the EEG paper's final analysis cohort. Ethics approval and participant consent follow the study protocol and its EEG amendment as documented in the associated EEG paper.
+
+## Session and Cohort Breakdown
+
+This derivative release contains **124 coded participants** and **160 EEG recordings** across two sessions: **94** recordings in `ses-01` and **66** recordings in `ses-02`.
