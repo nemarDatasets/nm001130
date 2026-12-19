@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia",
-  "description": "This dataset is a BIDS derivative of preprocessed EEG recordings from a randomized controlled trial comparing in-vivo exposure therapy with virtual reality exposure therapy for spider phobia. It contains BrainVision-format EEG data with session labels for 124 participant rows, including recordings excluded from the final analysis cohort of the associated paper. The data were preprocessed from the upstream Stockholm University figshare release.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 512 Hz. Upstream preprocessing used a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, FastICA eye-blink artifact removal, and resampling to 256 Hz. The data were converted to BrainVision format in BIDS.",
+  "description": "A BIDS derivative release of preprocessed EEG data from a randomized controlled trial comparing in-vivo and virtual reality exposure therapy for spider phobia. It contains 124 coded participants and 160 EEG recordings across two sessions (94 in ses-01, 66 in ses-02). The data are converted from the upstream Stockholm University figshare release and include participants who were excluded from the associated paper's final analysis.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 512 Hz. Upstream preprocessing used a 0.1 Hz 4th-order two-pass Butterworth high-pass filter, spherical-spline interpolation of noisy channels, common average re-referencing, FastICA eye-blink artifact removal, and resampling to 256 Hz. The data were then converted to BrainVision format in BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +27,9 @@
       "term": "spider phobia"
     },
     {
-      "term": "virtual reality exposure therapy"
+      "term": "Virtual Reality Exposure Therapy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D063367"
     },
     {
       "term": "in vivo exposure therapy"
@@ -92,5 +94,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8136f85f441e47ba3a6908e479bdb894dfa84cb312fcbe080f5b78c93e70c9db"
+  "source_hash": "930d76a704424c04ada9bf1b11d3086a69c9d14ae095b278e55a4266694756fd"
 }
