@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001130-blue)](https://doi.org/10.82901/nemar.nm001130)
+
 # Open data: Electrophysiological correlates of in-vivo and virtual reality therapy in spider phobia
 
 ## Ethics & Regulatory Approval
