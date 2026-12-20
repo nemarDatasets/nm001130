@@ -2,7 +2,7 @@
 
 ## Ethics & Regulatory Approval
 
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
+This randomized controlled trial (ClinicalTrials.gov NCT02533310) received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31, including the EEG amendment). Written informed consent was obtained from all participants prior to data collection, as documented in the published article (doi:10.1111/psyp.14117).
 
 Source: EuropePMC:PMC4736108
 
@@ -11,51 +11,19 @@ Source: EuropePMC:PMC4736108
 Processed BIDS derivative conversion of the upstream EEG release.
 
 
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
+Source: EuropePMC:PMC4736108
 
 Source: EuropePMC:PMC4736108
 
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
+Source: EuropePMC:PMC4736108
 
 Source: EuropePMC:PMC4736108
 
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
+Source: EuropePMC:PMC4736108
 
 Source: EuropePMC:PMC4736108
 
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
-
 Source: EuropePMC:PMC4736108
-
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
-
-Source: EuropePMC:PMC4736108
-
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
-
-Source: EuropePMC:PMC4736108
-
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
-
-Source: EuropePMC:PMC4736108
-
-## Ethics & Regulatory Approval
-
-> This randomized controlled trial is registered in the ClinicalTrials.gov database (NCT02533310) and has received ethical approval from the Stockholm Regional Ethical Review Board (Dnr 472-31). Written informed consent will be obtained from all participants at the premeasurement occasion.
 
 Source: EuropePMC:PMC4736108
 
@@ -69,4 +37,4 @@ This derivative release contains **124 coded participants** and **160 EEG record
 
 ## Task Description
 
-The EEG recordings correspond to the **picture-detection task** (participants performed a fixation-cross brief-change detection task while pictures appeared (see `doi:10.1111/psyp.14117`, Methods 2.3)), distinct from the separate behavioral/fMRI task in the broader study.
+The EEG recordings correspond to the **picture-detection task** (participants performed a fixation-cross brief-change detection task while pictures appeared (see `doi:10.1111/psyp.14117`, Methods 2.3)), distinct from other tasks in the broader study (this release contains EEG data only).
